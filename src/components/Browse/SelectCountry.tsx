@@ -19,9 +19,9 @@ import { CountrySelection } from "@/lib/types";
 
 type SelectProps = {
   data: CountrySelection[];
-  setSelectedCountry: React.Dispatch<React.SetStateAction<String | null>>;
-  setSelectedLanguage: React.Dispatch<React.SetStateAction<String | null>>;
-  selectedCountry: String | null;
+  setSelectedCountry: React.Dispatch<React.SetStateAction<string | null>>;
+  setSelectedLanguage: React.Dispatch<React.SetStateAction<string | null>>;
+  selectedCountry: string | null;
 };
 
 export function SelectCountry({
@@ -40,7 +40,7 @@ export function SelectCountry({
           variant="outline"
           role="combobox"
           aria-expanded={open}
-          className="w-[200px] justify-between"
+          className="w-[180px] md:w-[200px] justify-between"
         >
           {selectedCountry
             ? value

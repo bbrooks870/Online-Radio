@@ -19,9 +19,9 @@ import { LanguageSelection } from "@/lib/types";
 
 type SelectProps = {
   data: LanguageSelection[];
-  setSelectedLanguage: React.Dispatch<React.SetStateAction<String | null>>;
-  setSelectedCountry: React.Dispatch<React.SetStateAction<String | null>>;
-  selectedLanguage: String | null;
+  setSelectedLanguage: React.Dispatch<React.SetStateAction<string | null>>;
+  setSelectedCountry: React.Dispatch<React.SetStateAction<string | null>>;
+  selectedLanguage: string | null;
 };
 
 export function SelectLanguage({
@@ -40,7 +40,7 @@ export function SelectLanguage({
           variant="outline"
           role="combobox"
           aria-expanded={open}
-          className="w-[200px] justify-between"
+          className="w-[180px] md:w-[200px] justify-between"
         >
           {selectedLanguage
             ? value

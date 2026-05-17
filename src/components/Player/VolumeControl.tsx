@@ -25,11 +25,11 @@ const VolumeControl = () => {
           <Volume2 />
         </Button>
       </PopoverTrigger>
-      <PopoverContent className="flex gap-3 z-30">
+      <PopoverContent className="flex gap-3 z-30 bg-card border-border backdrop-blur-sm">
         <Button
           onClick={handleMute}
           variant="ghost"
-          className={`p-2 ${muted ? "bg-primary" : " text-foreground/50"}`}
+          className={`p-2 ${muted ? "bg-primary text-white" : " text-foreground/50"}`}
         >
           <VolumeX />
         </Button>
