@@ -34,7 +34,7 @@ const Player = () => {
   const fallbackImage = "https://img.freepik.com/premium-vector/radio-music-neon-sign-brick-wall-background-vector_118419-3950.jpg";
 
   return (
-    <div className="border-t border-border bg-card/95 backdrop-blur-xl flex-shrink-0 mb-16 lg:mb-0">
+    <div className="border-t border-border bg-card/95 backdrop-blur-xl flex-shrink-0">
       {sound ? (
         <div className="flex items-center gap-3 px-3 py-3 md:px-6 md:py-4 h-20 md:h-24">
           {/* Station info - left */}

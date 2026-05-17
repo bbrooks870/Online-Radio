@@ -5,7 +5,7 @@ import MobileTopBar from "./components/Shared/MobileTopBar";
 
 const App = () => {
   return (
-    <div className="h-screen flex flex-col bg-background overflow-hidden">
+    <div className="h-screen flex flex-col bg-background overflow-hidden pb-16 lg:pb-0">
       {/* Mobile top header - only visible below lg */}
       <MobileTopBar />
       {/* Main layout: sidebar + content */}
