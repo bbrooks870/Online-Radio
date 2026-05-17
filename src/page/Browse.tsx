@@ -11,9 +11,9 @@ import { useAudio } from "@/contexts/audioContext";
 
 const Browse = () => {
   const [stations, setStations] = useState<Station[]>([]);
-  const [selectedCountry, setSelectedCountry] = useState<String | null>(null);
-  const [selectedName, setSelectedName] = useState<String | null>(null);
-  const [selectedLanguage, setSelectedLanguage] = useState<String | null>(null);
+  const [selectedCountry, setSelectedCountry] = useState<string | null>(null);
+  const [selectedName, setSelectedName] = useState<string | null>(null);
+  const [selectedLanguage, setSelectedLanguage] = useState<string | null>(null);
   const [countries, setCountries] = useState<CountrySelection[]>([]);
   const [languages, setLanguages] = useState<LanguageSelection[]>([]);
   const [loading, setLoading] = useState(false);

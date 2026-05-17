@@ -26,6 +26,7 @@ const Favorites = () => {
           <div>
             <h2 className="text-2xl font-bold text-foreground mb-2">No favorites yet</h2>
             <p className="text-muted-foreground mb-6">Start browsing and heart the stations you love</p>
+            {/* Button asChild renders the Radix Slot which merges button styles onto NavLink's <a> - correct pattern for navigation CTAs */}
             <Button asChild>
               <NavLink to="/">Browse Stations</NavLink>
             </Button>

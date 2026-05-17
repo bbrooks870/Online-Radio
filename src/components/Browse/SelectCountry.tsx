@@ -19,9 +19,9 @@ import { CountrySelection } from "@/lib/types";
 
 type SelectProps = {
   data: CountrySelection[];
-  setSelectedCountry: React.Dispatch<React.SetStateAction<String | null>>;
-  setSelectedLanguage: React.Dispatch<React.SetStateAction<String | null>>;
-  selectedCountry: String | null;
+  setSelectedCountry: React.Dispatch<React.SetStateAction<string | null>>;
+  setSelectedLanguage: React.Dispatch<React.SetStateAction<string | null>>;
+  selectedCountry: string | null;
 };
 
 export function SelectCountry({

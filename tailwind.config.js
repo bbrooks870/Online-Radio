@@ -51,13 +51,6 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        brand: {
-          red: '#e63946',
-          'red-dark': '#c1121f',
-          navy: '#09090f',
-          'navy-card': '#0f0f1a',
-          'navy-border': '#1a1a2e',
-        },
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],

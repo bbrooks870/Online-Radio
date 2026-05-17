@@ -52,7 +52,6 @@ const RadioMap = () => {
           </div>
         ) : (
           <MapContainer
-            style={{ height: 500 }}
             className="h-[450px] md:h-[600px]"
             center={[50, 50]}
             zoom={2}
