@@ -69,6 +69,10 @@ module.exports = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        "fade-in": {
+          from: { opacity: '0', transform: 'translateY(8px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
         "pulse-ring": {
           '0%, 100%': { opacity: '1' },
           '50%': { opacity: '0.5' },
