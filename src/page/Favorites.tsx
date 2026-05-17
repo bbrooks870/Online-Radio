@@ -1,30 +1,44 @@
 import FilteredStations from "@/components/Shared/FilteredStations";
 import { Button } from "@/components/ui/button";
 import { useAudio } from "@/contexts/audioContext";
-import { useNav } from "@/contexts/navContext";
-import { Menu } from "lucide-react";
+import { Heart } from "lucide-react";
+import { NavLink } from "react-router-dom";
 
 const Favorites = () => {
   const { likedStations } = useAudio();
-  const { setOpen } = useNav();
 
   return (
-    <div className="relative">
-      <div className="py-6 text-center">
-        <h1 className="text-5xl font-bold">Favorites</h1>
-        <h1 className="text-2xl leading-8  font-thin">
-          All Your Favorite Stations
+    <div className="flex flex-col gap-6">
+      {/* Hero header */}
+      <div className="pt-2 pb-4">
+        <p className="text-xs font-bold tracking-widest text-primary uppercase mb-2">My Collection</p>
+        <h1 className="text-4xl md:text-5xl font-black text-foreground leading-tight mb-2">
+          Your Favorites
         </h1>
+        <p className="text-muted-foreground text-lg">Stations you love, always at hand</p>
       </div>
-      <Button
-        variant={"unstyled"}
-        onClick={() => setOpen(true)}
-        className="absolute left-4 top-4 h-16 w-16 lg:hidden  text-foreground"
-      >
-        <Menu className="w-full h-full" />
-      </Button>
 
-      <FilteredStations stations={likedStations} loading={false} />
+      {likedStations.length === 0 ? (
+        <div className="flex flex-col items-center justify-center py-16 gap-6 text-center">
+          <div className="bg-secondary rounded-full p-8">
+            <Heart className="h-12 w-12 text-muted-foreground" />
+          </div>
+          <div>
+            <h2 className="text-2xl font-bold text-foreground mb-2">No favorites yet</h2>
+            <p className="text-muted-foreground mb-6">Start browsing and heart the stations you love</p>
+            <Button asChild>
+              <NavLink to="/">Browse Stations</NavLink>
+            </Button>
+          </div>
+        </div>
+      ) : (
+        <>
+          <p className="text-sm text-muted-foreground -mt-4">
+            {likedStations.length} saved station{likedStations.length !== 1 ? "s" : ""}
+          </p>
+          <FilteredStations stations={likedStations} loading={false} />
+        </>
+      )}
     </div>
   );
 };

@@ -40,7 +40,7 @@ export function SelectLanguage({
           variant="outline"
           role="combobox"
           aria-expanded={open}
-          className="w-[200px] justify-between"
+          className="w-[180px] md:w-[200px] justify-between"
         >
           {selectedLanguage
             ? value
